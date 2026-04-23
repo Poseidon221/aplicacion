@@ -1,0 +1,10 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorTextoSecundario">#757575</color>
+
+    <!-- Color de fondo agregado -->
+    <color name="colorFondo">#F5F5F5</color>
+</resources>
