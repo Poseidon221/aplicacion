@@ -36,7 +36,7 @@
             android:background="@android:drawable/edit_text"/>
 
         <EditText
-            android:id="@+id/etDescription"
+            android:id="@+id/etDescripcion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="Descripción"
@@ -89,7 +89,7 @@
                 app:backgroundTint="#ff9800"
                 />
             <Button
-                android:id="@+id/btnEliminar"
+                android:id="@+id/btnBorrar"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
